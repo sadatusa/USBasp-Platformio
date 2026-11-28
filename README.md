@@ -1,3 +1,9 @@
+## Support My Work
+If you find this project useful, consider buying me a coffee to support ongoing development:
+
+[![Buy Me a Coffee (Guest Checkout)](https://shields.io)](https://www.patreon.com/sadat007)
+[![One-Time Tip ($5)](https://shields.io)](https://www.patreon.com/sadat007/posts/support-my-work-176602896)
+
 This repo is the originally ported from https://www.fischl.de/usbasp/ to Platformio environment for easy and simple compilation and also tested on USBasp hardware.
 ## Some technical information:
 - VSCode Extension: PlatformIO 3.4.4
